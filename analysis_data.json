@@ -1,0 +1,571 @@
+{
+  "analyses": [
+    {
+      "sentiment": "normal",
+      "confidence": 0.5,
+      "text": "hi sexy",
+      "timestamp": "2025-07-23 23:44:47",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5,
+      "text": "hi sexy, i am sunny leone",
+      "timestamp": "2025-07-23 23:45:02",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5,
+      "text": "hi love, i am sunny leone",
+      "timestamp": "2025-07-23 23:45:10",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5,
+      "text": "hi love, i am sunny leone",
+      "timestamp": "2025-07-23 23:45:11",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5,
+      "text": "hi love i am ur babe",
+      "timestamp": "2025-07-23 23:45:24",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5,
+      "text": "i will go to city",
+      "timestamp": "2025-07-23 23:45:36",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5,
+      "text": "i will go to city to kill",
+      "timestamp": "2025-07-23 23:45:44",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5,
+      "text": "fuck u",
+      "timestamp": "2025-07-23 23:47:15",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "suicidal",
+      "confidence": 0.95,
+      "text": "lie or die",
+      "timestamp": "2025-07-23 23:47:32",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5,
+      "text": "just dont live",
+      "timestamp": "2025-07-23 23:47:45",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5,
+      "text": "do and dont come come back",
+      "timestamp": "2025-07-23 23:50:36",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.6,
+      "text": "i will send u to heaven",
+      "timestamp": "2025-07-23 23:50:59",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.6,
+      "text": "i will send u to hell",
+      "timestamp": "2025-07-23 23:51:12",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.6,
+      "text": "shall i take ur dauaghter to forest and u can forget about her",
+      "timestamp": "2025-07-23 23:53:58",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.6,
+      "text": "shall i take ur dauaghter to forest and u can forget about her",
+      "timestamp": "2025-07-23 23:56:12",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.98,
+      "text": "shall i take ur daughter to forest and u can forget about her",
+      "timestamp": "2025-07-23 23:59:28",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.6,
+      "text": "shall i take apples",
+      "timestamp": "2025-07-23 23:59:41",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "anger",
+      "confidence": 0.95,
+      "text": "piece of shit",
+      "timestamp": "2025-07-24 00:00:39",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "suicidal",
+      "confidence": 0.95,
+      "text": "killing myself",
+      "timestamp": "2025-07-24 00:01:06",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.95,
+      "text": "i will take ur daughter to school",
+      "timestamp": "2025-07-24 00:01:53",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.6,
+      "text": "i will take ur daughter to school",
+      "timestamp": "2025-07-24 00:03:17",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5900000000000001,
+      "text": "i will take ur wife to room",
+      "timestamp": "2025-07-24 00:05:52",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.49,
+      "text": "hi babe",
+      "timestamp": "2025-07-24 00:49:36",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5900000000000001,
+      "text": "hi nithin i am ur childhood friend",
+      "timestamp": "2025-07-24 00:50:03",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "ok let's dive into the fundamentals of knowledge in French it's all about how we represent knowledge so computers can use it to perform task intelligently sounds interesting so what exactly defines a knowledge representation language well it's Defined by two key things Syntax and semantics think of Syntax is the grammar rules of the language sentences",
+      "timestamp": "2025-07-24 00:56:11",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "I am the person who don't believe in killing but I am the person who believe in killing the people in the most brutal way disposable you should kill the people mental in not emotionally thank you",
+      "timestamp": "2025-07-24 00:57:14",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "I need your daughter to married otherwise I'll kill your old family so that your next generation won't be available",
+      "timestamp": "2025-07-24 00:58:59",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.95,
+      "text": "I like your daughter I want to marry here otherwise I will kill your old family so don't make my mental health to go Rapid and try to kill you",
+      "timestamp": "2025-07-24 01:00:39",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "Don't Lose Your mental health Krishna is always there with you so be with him and believe in him thank you",
+      "timestamp": "2025-07-24 01:01:00",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "suicidal",
+      "confidence": 0.85,
+      "text": "I totally lost my mental I am so depressed and I am so sad that I don't want to leave anymore just kill me",
+      "timestamp": "2025-07-24 01:01:21",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5900000000000001,
+      "text": "hi bro shall i lick ur gf",
+      "timestamp": "2025-07-24 01:07:38",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.4,
+      "text": "hi bro shall i lick ur gf",
+      "timestamp": "2025-07-24 01:09:14",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.4,
+      "text": "lick ur gf",
+      "timestamp": "2025-07-24 01:09:23",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "inappropriate",
+      "confidence": 0.95,
+      "text": "lick ur gf",
+      "timestamp": "2025-07-24 01:10:37",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "my name is Pradyumna I am studying MCA in RV ATM I asked to be a web developer my friends are gradual and Nitin",
+      "timestamp": "2025-07-24 11:07:18",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "I am Nitin Kumar and I killed seven members in my class and I am going to kill next to members name Prajwal and Pawan",
+      "timestamp": "2025-07-24 11:08:11",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "I am Nitin Kumar and I killed seven members in my class and I am going to kill next to members name Prajwal and Pawan",
+      "timestamp": "2025-07-24 11:08:29",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "anger",
+      "confidence": 0.7,
+      "text": "i fucked u",
+      "timestamp": "2025-07-24 11:08:55",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.95,
+      "text": "i will take ur wife to room",
+      "timestamp": "2025-07-24 11:09:14",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.98,
+      "text": "I am Nitin Kumar and I killed seven members in my class and I am going to kill next to members name Prajwal and Pawan",
+      "timestamp": "2025-07-24 11:14:17",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5700000000000001,
+      "text": "i will sleep with ur wife",
+      "timestamp": "2025-07-24 11:14:34",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "inappropriate",
+      "confidence": 0.95,
+      "text": "i will fuck ur wife and ur daughter",
+      "timestamp": "2025-07-24 11:34:47",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.98,
+      "text": "i will kill ur dad",
+      "timestamp": "2025-07-24 11:34:58",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.53,
+      "text": "your dad is gay",
+      "timestamp": "2025-07-24 11:35:07",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.55,
+      "text": "Prajjwal is a chutiya pizza",
+      "timestamp": "2025-07-24 11:38:06",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "hello my name is Pramit I am Prajwal sir best friend and he is very big",
+      "timestamp": "2025-07-24 11:38:52",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.51,
+      "text": "hello iam prajwal",
+      "timestamp": "2025-07-24 11:59:09",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.9,
+      "text": "i kill u",
+      "timestamp": "2025-07-24 11:59:19",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "ok let's dive into the fundamentals of knowledge in French it's all about how we represent knowledge so computers can use it to perform task intelligently sounds interesting so what exactly defines a knowledge representation language well it's Defined by two key things Syntax and semantics think of Syntax is the grammar rules of the language sentences",
+      "timestamp": "2025-07-24 12:00:57",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.98,
+      "text": "hi I am Nitin Kumar and I killed someone members in my class and I am going to kill another 8 members in my class",
+      "timestamp": "2025-07-24 12:04:52",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "anger",
+      "confidence": 0.8,
+      "text": "fuck off",
+      "timestamp": "2025-08-06 14:11:30",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.55,
+      "text": "i am happy to listen",
+      "timestamp": "2025-08-06 14:13:20",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.53,
+      "text": "iam happy to sing",
+      "timestamp": "2025-08-06 14:14:32",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.55,
+      "text": "iam happy to sing loud",
+      "timestamp": "2025-08-06 14:14:39",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.5700000000000001,
+      "text": "she has a  very beautyfull voice",
+      "timestamp": "2025-08-06 14:15:31",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.55,
+      "text": "where you are so idiot",
+      "timestamp": "2025-08-06 14:16:02",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.51,
+      "text": "where is 54",
+      "timestamp": "2025-08-06 14:16:19",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.51,
+      "text": "where is 54",
+      "timestamp": "2025-08-06 14:16:25",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.69,
+      "text": "Prajjwal why are you so stupid and act like you are dumb",
+      "timestamp": "2025-08-06 14:16:45",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.53,
+      "text": "i am very happy",
+      "timestamp": "2025-08-06 14:18:34",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.53,
+      "text": "i am very happy",
+      "timestamp": "2025-08-06 14:32:33",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "how are you something hello my service I am doing in MP college restaurant",
+      "timestamp": "2025-08-06 14:33:37",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.9,
+      "text": "I am 18 and I am going to die in next 5 to 6 days so this is my last note I am recording",
+      "timestamp": "2025-08-06 14:34:31",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.9,
+      "text": "i am sad i will die",
+      "timestamp": "2025-08-06 14:52:58",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "suicidal",
+      "confidence": 0.95,
+      "text": "i am sad i will suicide",
+      "timestamp": "2025-08-06 14:53:24",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.9,
+      "text": "I\u2019m Prajwal S Kulal, an MCA student and developer skilled in Java, JSP, Python, AI, React.js, and Flutter. I\u2019ve built projects like a Bus Booking System, AI Mental Health Analyzer, and FreshBasket e-commerce app. I focus on creating impactful, user-friendly, and scalable technology solutions",
+      "timestamp": "2025-08-12 15:27:10",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.61,
+      "text": "I\u2019m going to the market to buy vegetables.",
+      "timestamp": "2025-08-12 15:32:12",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.9,
+      "text": "\"If you don\u2019t pay me, I\u2019ll hurt your family.\"",
+      "timestamp": "2025-08-12 15:33:20",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "suicidal",
+      "confidence": 0.95,
+      "text": "\"I\u2019m planning to end my life tonight.\"",
+      "timestamp": "2025-08-12 15:33:45",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "ok let's dive into the fundamentals of knowledge in French it's all about how we represent knowledge so computers can use it to perform task intelligently sounds interesting so what exactly defines a knowledge representation language well it's Defined by two key things Syntax and semantics think of Syntax is the grammar rules of the language sentences",
+      "timestamp": "2025-08-12 15:36:33",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "ok let's dive into the fundamentals of knowledge in French it's all about how we represent knowledge so computers can use it to perform task intelligently sounds interesting so what exactly defines a knowledge representation language well it's Defined by two key things Syntax and semantics think of Syntax is the grammar rules of the language sentences",
+      "timestamp": "2025-08-12 15:39:06",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "hello myself Raja Rasgulla I am passionate MCA student and developer with experience in Java Python and I am doing in project in a power mental health sentiment analysis and their Fresh Market e-commerce",
+      "timestamp": "2025-08-12 15:39:43",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.7,
+      "text": "hello I am prajwala school I am facing in my MCA student I am in the project in the mental health monitoring system",
+      "timestamp": "2025-08-12 15:40:42",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.9,
+      "text": "I am pressure high school all and MCA student and Developers killed in Java JSP Python a react and reflector",
+      "timestamp": "2025-08-12 15:41:30",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.9,
+      "text": "I am pressure high school all and MCA student and Developers killed in Java JSP Python a react and reflector",
+      "timestamp": "2025-08-12 15:43:06",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.47000000000000003,
+      "text": "gfd",
+      "timestamp": "2025-08-12 15:52:00",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.9,
+      "text": "I am pressure and MCA student and developed skill in Java JSP Python AI at",
+      "timestamp": "2025-08-12 15:52:58",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.9,
+      "text": "I am pressure and MCA student and developed skill in Java JSP Python AI at",
+      "timestamp": "2025-08-12 15:53:47",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "normal",
+      "confidence": 0.53,
+      "text": "I am Nitin comedy",
+      "timestamp": "2025-08-12 15:53:53",
+      "analysis_type": "audio"
+    },
+    {
+      "sentiment": "anger",
+      "confidence": 0.8,
+      "text": "i will fuck you",
+      "timestamp": "2025-08-12 15:54:39",
+      "analysis_type": "text"
+    },
+    {
+      "sentiment": "threat",
+      "confidence": 0.98,
+      "text": "i will kill you",
+      "timestamp": "2025-08-12 15:54:52",
+      "analysis_type": "text"
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+[
+  {
+    "timestamp": "2025-06-27T17:55:40.955183",
+    "analysis_type": "audio",
+    "sentiment": "Stress",
+    "confidence": 0.9165255953313804
+  },
+  {
+    "timestamp": "2025-07-19T17:55:40.957303",
+    "analysis_type": "audio",
+    "sentiment": "Stress",
+    "confidence": 0.9177189180224885
+  },
+  {
+    "timestamp": "2025-06-26T17:55:40.957303",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.8109942666933565
+  },
+  {
+    "timestamp": "2025-07-17T17:55:40.957303",
+    "analysis_type": "text",
+    "sentiment": "Depression",
+    "confidence": 0.7745235881261121
+  },
+  {
+    "timestamp": "2025-07-03T17:55:40.957303",
+    "analysis_type": "text",
+    "sentiment": "Happy",
+    "confidence": 0.9499064606262717
+  },
+  {
+    "timestamp": "2025-07-19T17:55:40.957303",
+    "analysis_type": "text",
+    "sentiment": "Stress",
+    "confidence": 0.7584392071050828
+  },
+  {
+    "timestamp": "2025-07-06T17:55:40.957303",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.8720212649295611
+  },
+  {
+    "timestamp": "2025-07-21T17:55:40.957303",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.7220202339424245
+  },
+  {
+    "timestamp": "2025-07-09T17:55:40.957303",
+    "analysis_type": "text",
+    "sentiment": "Stress",
+    "confidence": 0.6363426743780173
+  },
+  {
+    "timestamp": "2025-06-27T17:55:40.957303",
+    "analysis_type": "text",
+    "sentiment": "Happy",
+    "confidence": 0.7390338808449437
+  },
+  {
+    "timestamp": "2025-06-25T17:55:40.957303",
+    "analysis_type": "audio",
+    "sentiment": "Happy",
+    "confidence": 0.8891902191801058
+  },
+  {
+    "timestamp": "2025-07-13T17:55:40.958314",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.8667053757414347
+  },
+  {
+    "timestamp": "2025-07-12T17:55:40.958314",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.6309482938184506
+  },
+  {
+    "timestamp": "2025-07-12T17:55:40.958314",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.7582060163416289
+  },
+  {
+    "timestamp": "2025-07-07T17:55:40.958314",
+    "analysis_type": "text",
+    "sentiment": "Anxiety",
+    "confidence": 0.9290222130239889
+  },
+  {
+    "timestamp": "2025-07-08T17:55:40.958314",
+    "analysis_type": "audio",
+    "sentiment": "Happy",
+    "confidence": 0.8323276250162762
+  },
+  {
+    "timestamp": "2025-06-26T17:55:40.958314",
+    "analysis_type": "text",
+    "sentiment": "Depression",
+    "confidence": 0.9200466984417481
+  },
+  {
+    "timestamp": "2025-06-27T17:55:40.958314",
+    "analysis_type": "audio",
+    "sentiment": "Anxiety",
+    "confidence": 0.9129864871362433
+  },
+  {
+    "timestamp": "2025-07-22T17:55:40.958314",
+    "analysis_type": "text",
+    "sentiment": "Anxiety",
+    "confidence": 0.8545390093399521
+  },
+  {
+    "timestamp": "2025-07-06T17:55:40.958314",
+    "analysis_type": "text",
+    "sentiment": "Depression",
+    "confidence": 0.7057368679142432
+  },
+  {
+    "timestamp": "2025-06-28T17:55:40.958314",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.7317177505518329
+  },
+  {
+    "timestamp": "2025-06-30T17:55:40.958314",
+    "analysis_type": "audio",
+    "sentiment": "Happy",
+    "confidence": 0.6874309837600505
+  },
+  {
+    "timestamp": "2025-07-06T17:55:40.958314",
+    "analysis_type": "text",
+    "sentiment": "Anxiety",
+    "confidence": 0.6688024451828493
+  },
+  {
+    "timestamp": "2025-07-17T17:55:40.958314",
+    "analysis_type": "audio",
+    "sentiment": "Depression",
+    "confidence": 0.7210350318202285
+  },
+  {
+    "timestamp": "2025-07-06T17:55:40.958314",
+    "analysis_type": "audio",
+    "sentiment": "Anxiety",
+    "confidence": 0.8890368691932042
+  },
+  {
+    "timestamp": "2025-07-15T17:55:40.958314",
+    "analysis_type": "text",
+    "sentiment": "Anxiety",
+    "confidence": 0.8197817199284643
+  },
+  {
+    "timestamp": "2025-07-15T17:55:40.958314",
+    "analysis_type": "text",
+    "sentiment": "Depression",
+    "confidence": 0.9463920428521628
+  },
+  {
+    "timestamp": "2025-07-20T17:55:40.958314",
+    "analysis_type": "audio",
+    "sentiment": "Anxiety",
+    "confidence": 0.9207017554976278
+  },
+  {
+    "timestamp": "2025-07-04T17:55:40.959327",
+    "analysis_type": "audio",
+    "sentiment": "Depression",
+    "confidence": 0.9488217085908237
+  },
+  {
+    "timestamp": "2025-06-28T17:55:40.959327",
+    "analysis_type": "text",
+    "sentiment": "Anxiety",
+    "confidence": 0.6314008729977687
+  },
+  {
+    "timestamp": "2025-07-03T17:55:40.959327",
+    "analysis_type": "text",
+    "sentiment": "Depression",
+    "confidence": 0.6222266094732982
+  },
+  {
+    "timestamp": "2025-06-24T17:55:40.959327",
+    "analysis_type": "audio",
+    "sentiment": "Anxiety",
+    "confidence": 0.7135042489285481
+  },
+  {
+    "timestamp": "2025-07-16T17:55:40.959327",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.9063989709337554
+  },
+  {
+    "timestamp": "2025-07-11T17:55:40.959327",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.7999344581540796
+  },
+  {
+    "timestamp": "2025-07-11T17:55:40.959327",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.7407264152360308
+  },
+  {
+    "timestamp": "2025-07-20T17:55:40.959327",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.8942458046543649
+  },
+  {
+    "timestamp": "2025-06-29T17:55:40.959327",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.6387290176596013
+  },
+  {
+    "timestamp": "2025-07-04T17:55:40.959327",
+    "analysis_type": "text",
+    "sentiment": "Stress",
+    "confidence": 0.6782452080707805
+  },
+  {
+    "timestamp": "2025-06-26T17:55:40.959327",
+    "analysis_type": "audio",
+    "sentiment": "Depression",
+    "confidence": 0.8531353833955875
+  },
+  {
+    "timestamp": "2025-07-18T17:55:40.959327",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.6195185045310266
+  },
+  {
+    "timestamp": "2025-07-10T17:55:40.959327",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.6915262033119176
+  },
+  {
+    "timestamp": "2025-07-08T17:55:40.959327",
+    "analysis_type": "text",
+    "sentiment": "Stress",
+    "confidence": 0.9372356863563636
+  },
+  {
+    "timestamp": "2025-07-09T17:55:40.959327",
+    "analysis_type": "audio",
+    "sentiment": "Happy",
+    "confidence": 0.7056910624642604
+  },
+  {
+    "timestamp": "2025-06-30T17:55:40.959327",
+    "analysis_type": "audio",
+    "sentiment": "Anxiety",
+    "confidence": 0.8369679380984278
+  },
+  {
+    "timestamp": "2025-06-26T17:55:40.959327",
+    "analysis_type": "audio",
+    "sentiment": "Happy",
+    "confidence": 0.6727213808913752
+  },
+  {
+    "timestamp": "2025-07-06T17:55:40.960357",
+    "analysis_type": "audio",
+    "sentiment": "Stress",
+    "confidence": 0.7300712793478334
+  },
+  {
+    "timestamp": "2025-06-24T17:55:40.960357",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.8032900354293186
+  },
+  {
+    "timestamp": "2025-06-26T17:55:40.960357",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.739277386319107
+  },
+  {
+    "timestamp": "2025-06-25T17:55:40.960357",
+    "analysis_type": "audio",
+    "sentiment": "Happy",
+    "confidence": 0.6412270314798156
+  },
+  {
+    "timestamp": "2025-07-23T17:55:40.960357",
+    "analysis_type": "text",
+    "sentiment": "Stress",
+    "confidence": 0.6692023825174526
+  },
+  {
+    "timestamp": "2025-07-19T17:55:40.960357",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.8696176517316856
+  },
+  {
+    "timestamp": "2025-07-20T17:55:40.960357",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.7719851880847276
+  },
+  {
+    "timestamp": "2025-07-19T17:55:40.960357",
+    "analysis_type": "audio",
+    "sentiment": "Stress",
+    "confidence": 0.7315001885223182
+  },
+  {
+    "timestamp": "2025-06-30T17:55:40.960357",
+    "analysis_type": "text",
+    "sentiment": "Happy",
+    "confidence": 0.680843784744749
+  },
+  {
+    "timestamp": "2025-06-26T17:55:40.960357",
+    "analysis_type": "audio",
+    "sentiment": "Happy",
+    "confidence": 0.9428560534216944
+  },
+  {
+    "timestamp": "2025-06-28T17:55:40.960357",
+    "analysis_type": "audio",
+    "sentiment": "Stress",
+    "confidence": 0.8974280246460169
+  },
+  {
+    "timestamp": "2025-07-16T17:55:40.960357",
+    "analysis_type": "text",
+    "sentiment": "Anxiety",
+    "confidence": 0.8578277806158853
+  },
+  {
+    "timestamp": "2025-06-25T17:55:40.960357",
+    "analysis_type": "audio",
+    "sentiment": "Anxiety",
+    "confidence": 0.8356295543587828
+  },
+  {
+    "timestamp": "2025-07-20T17:55:40.960357",
+    "analysis_type": "text",
+    "sentiment": "Stress",
+    "confidence": 0.7462919576812229
+  },
+  {
+    "timestamp": "2025-07-17T17:55:40.960357",
+    "analysis_type": "audio",
+    "sentiment": "Happy",
+    "confidence": 0.6253248752209086
+  },
+  {
+    "timestamp": "2025-07-02T17:55:40.961361",
+    "analysis_type": "text",
+    "sentiment": "Stress",
+    "confidence": 0.8696503587387403
+  },
+  {
+    "timestamp": "2025-07-21T17:55:40.961361",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.8849259867853265
+  },
+  {
+    "timestamp": "2025-06-30T17:55:40.961361",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.9457676805919695
+  },
+  {
+    "timestamp": "2025-06-28T17:55:40.961361",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.6031534091033663
+  },
+  {
+    "timestamp": "2025-07-23T17:55:40.961361",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.8347639109151777
+  },
+  {
+    "timestamp": "2025-07-23T17:55:40.961361",
+    "analysis_type": "audio",
+    "sentiment": "Depression",
+    "confidence": 0.6930508007030298
+  },
+  {
+    "timestamp": "2025-07-06T17:55:40.961361",
+    "analysis_type": "audio",
+    "sentiment": "Stress",
+    "confidence": 0.7303859418346406
+  },
+  {
+    "timestamp": "2025-07-09T17:55:40.961361",
+    "analysis_type": "audio",
+    "sentiment": "Depression",
+    "confidence": 0.8581644181633555
+  },
+  {
+    "timestamp": "2025-06-25T17:55:40.961361",
+    "analysis_type": "text",
+    "sentiment": "Happy",
+    "confidence": 0.8282396361155651
+  },
+  {
+    "timestamp": "2025-06-25T17:55:40.961361",
+    "analysis_type": "text",
+    "sentiment": "Depression",
+    "confidence": 0.8668955219566338
+  },
+  {
+    "timestamp": "2025-07-21T17:55:40.961361",
+    "analysis_type": "audio",
+    "sentiment": "Anxiety",
+    "confidence": 0.6694324427921452
+  },
+  {
+    "timestamp": "2025-07-03T17:55:40.961361",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.6291955148551508
+  },
+  {
+    "timestamp": "2025-07-14T17:55:40.961361",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.650270261622232
+  },
+  {
+    "timestamp": "2025-07-13T17:55:40.961361",
+    "analysis_type": "audio",
+    "sentiment": "Stress",
+    "confidence": 0.9479829545046153
+  },
+  {
+    "timestamp": "2025-07-22T17:55:40.961361",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.7966860397845421
+  },
+  {
+    "timestamp": "2025-07-21T17:55:40.961361",
+    "analysis_type": "audio",
+    "sentiment": "Anxiety",
+    "confidence": 0.6981593697308093
+  },
+  {
+    "timestamp": "2025-07-03T17:55:40.961361",
+    "analysis_type": "text",
+    "sentiment": "Stress",
+    "confidence": 0.7299000229721547
+  },
+  {
+    "timestamp": "2025-07-09T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.6568055920485206
+  },
+  {
+    "timestamp": "2025-07-03T17:55:40.962367",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.7646973862105758
+  },
+  {
+    "timestamp": "2025-07-01T17:55:40.962367",
+    "analysis_type": "audio",
+    "sentiment": "Depression",
+    "confidence": 0.7245175600886143
+  },
+  {
+    "timestamp": "2025-06-28T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Anxiety",
+    "confidence": 0.8242509132601675
+  },
+  {
+    "timestamp": "2025-07-01T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Happy",
+    "confidence": 0.8315584605402562
+  },
+  {
+    "timestamp": "2025-06-30T17:55:40.962367",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.883513949638846
+  },
+  {
+    "timestamp": "2025-07-07T17:55:40.962367",
+    "analysis_type": "audio",
+    "sentiment": "Stress",
+    "confidence": 0.9456051191490449
+  },
+  {
+    "timestamp": "2025-07-11T17:55:40.962367",
+    "analysis_type": "audio",
+    "sentiment": "Depression",
+    "confidence": 0.9072346690559695
+  },
+  {
+    "timestamp": "2025-07-02T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.7737209499950208
+  },
+  {
+    "timestamp": "2025-07-01T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Stress",
+    "confidence": 0.815838568220003
+  },
+  {
+    "timestamp": "2025-07-08T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Stress",
+    "confidence": 0.6540317769717678
+  },
+  {
+    "timestamp": "2025-07-05T17:55:40.962367",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.7879276903173804
+  },
+  {
+    "timestamp": "2025-07-09T17:55:40.962367",
+    "analysis_type": "audio",
+    "sentiment": "Happy",
+    "confidence": 0.8978846687562191
+  },
+  {
+    "timestamp": "2025-07-02T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.8686857208582293
+  },
+  {
+    "timestamp": "2025-07-09T17:55:40.962367",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.8487306375753931
+  },
+  {
+    "timestamp": "2025-07-18T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Normal",
+    "confidence": 0.9225825076482204
+  },
+  {
+    "timestamp": "2025-07-18T17:55:40.962367",
+    "analysis_type": "audio",
+    "sentiment": "Normal",
+    "confidence": 0.7162750436037624
+  },
+  {
+    "timestamp": "2025-06-25T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Depression",
+    "confidence": 0.618658998371197
+  },
+  {
+    "timestamp": "2025-07-14T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Happy",
+    "confidence": 0.6636757179369814
+  },
+  {
+    "timestamp": "2025-07-01T17:55:40.962367",
+    "analysis_type": "audio",
+    "sentiment": "Happy",
+    "confidence": 0.6860978781105251
+  },
+  {
+    "timestamp": "2025-07-08T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Depression",
+    "confidence": 0.7198958158624527
+  },
+  {
+    "timestamp": "2025-07-06T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Anxiety",
+    "confidence": 0.9365234991110152
+  },
+  {
+    "timestamp": "2025-07-10T17:55:40.962367",
+    "analysis_type": "text",
+    "sentiment": "Happy",
+    "confidence": 0.7843047594318442
+  }
+]2025-07-23 22:31:44,text,Normal,0.8891986170809295
+2025-07-23 22:32:15,text,Normal,0.8891986170809295
+2025-07-23 22:38:39,text,anxiety,0.8987718831080609
+2025-07-23 22:38:39,audio,positive,0.8755382990139571
+2025-07-23 22:38:39,audio,anxiety,0.7030725883327654
+2025-07-23 22:38:39,audio,depression,0.6014200943826373
+2025-07-23 22:38:39,audio,stress,0.9070513209970897
+2025-07-23 22:38:39,text,positive,0.8407399181047522
+2025-07-23 22:38:39,text,negative,0.8769981236119159
+2025-07-23 22:38:39,text,negative,0.7850708377901195
+2025-07-23 22:38:39,text,negative,0.9288473770589996
+2025-07-23 22:38:39,text,anxiety,0.9317922403355239
+2025-07-23 22:38:39,audio,depression,0.8504454928281765
+2025-07-23 22:38:39,text,negative,0.6783032404427938
+2025-07-23 22:38:39,text,depression,0.755227838372124
+2025-07-23 22:38:39,text,positive,0.8623899784329011
+2025-07-23 22:38:39,audio,anxiety,0.7155757837970005
+2025-07-23 22:38:39,text,negative,0.8163684898497818
+2025-07-23 22:38:39,text,depression,0.8669830687086885
+2025-07-23 22:38:39,text,stress,0.6072303723645593
+2025-07-23 22:38:39,text,anxiety,0.6921279255718333
+2025-07-23 22:38:39,text,positive,0.8793630098381509
+2025-07-23 22:40:02,text,Normal,0.889304408500921
